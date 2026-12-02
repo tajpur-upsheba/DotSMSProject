@@ -1,0 +1,137 @@
+<resources>
+    <string name="app_name">Dot SMS Gateway</string>
+    <string name="brand_name">Dot.Solution</string>
+    <string name="brand_tagline">বাংলাদেশ · ডিরেক্ট সিম এসএমএস গেটওয়ে</string>
+
+    <!-- Navigation -->
+    <string name="nav_dashboard">ড্যাশবোর্ড</string>
+    <string name="nav_queue">কিউ</string>
+    <string name="nav_logs">লগ</string>
+    <string name="nav_settings">সেটিংস</string>
+
+    <!-- Language -->
+    <string name="lang_english">EN</string>
+    <string name="lang_bangla">বাংলা</string>
+
+    <!-- Gateway Status -->
+    <string name="gateway_status_online">গেটওয়ে চালু</string>
+    <string name="gateway_status_offline">গেটওয়ে বন্ধ</string>
+    <string name="gateway_status_syncing">সার্ভার সিঙ্ক হচ্ছে…</string>
+    <string name="gateway_status_error">মনোযোগ প্রয়োজন</string>
+    <string name="gateway_activate">গেটওয়ে চালু করুন</string>
+    <string name="gateway_deactivate">গেটওয়ে বন্ধ করুন</string>
+    <string name="gateway_activation_title">গেটওয়ে চালুর নিশ্চিতকরণ</string>
+    <string name="gateway_activation_body">Dot SMS Gateway চালু করলে আপনার HTTPS PHP ব্যাকএন্ড থেকে অনুমোদিত এসএমএস সংগ্রহ করে নির্বাচিত সিমের মাধ্যমে পাঠানো হবে। আপনার এয়ারটেল প্ল্যান অনুযায়ী চার্জ প্রযোজ্য হবে।</string>
+    <string name="gateway_activation_confirm">এখনই চালু করুন</string>
+    <string name="cancel">বাতিল</string>
+    <string name="confirm">নিশ্চিত করুন</string>
+    <string name="save">সংরক্ষণ</string>
+    <string name="close">বন্ধ করুন</string>
+
+    <!-- Server Status -->
+    <string name="server_connected">HTTPS সংযুক্ত</string>
+    <string name="server_disconnected">সংযোগ বিচ্ছিন্ন</string>
+    <string name="server_not_configured">API কনফিগার করা হয়নি</string>
+    <string name="server_last_heartbeat">সর্বশেষ সিঙ্ক: %1$s</string>
+    <string name="server_never_synced">এখনো সিঙ্ক হয়নি</string>
+
+    <!-- Stats -->
+    <string name="stats_daily_quota">দৈনিক এসএমএস কোটা</string>
+    <string name="stats_daily_used">আজ পাঠানো হয়েছে: %1$d / %2$d</string>
+    <string name="stats_sent">পাঠানো</string>
+    <string name="stats_delivered">ডেলিভারড</string>
+    <string name="stats_failed">ব্যর্থ</string>
+    <string name="stats_pending">অপেক্ষমাণ</string>
+
+    <!-- SIM Detection -->
+    <string name="sim_section_title">সিম ও অপারেটর তথ্য</string>
+    <string name="sim_slot_label">সিম %1$d</string>
+    <string name="sim_active_badge">সক্রিয় রুট</string>
+    <string name="sim_no_permission">সিম স্লট দেখতে ফোন অনুমতি প্রয়োজন</string>
+    <string name="sim_grant_permission">অনুমতি দিন</string>
+    <string name="sim_none_detected">ডিভাইসে কোনো সক্রিয় সিম পাওয়া যায়নি</string>
+    <string name="sim_system_default">সিস্টেম ডিফল্ট সিম</string>
+    <string name="sim_sub_id">Sub ID: %1$d</string>
+    <string name="sim_refresh">রিফ্রেশ সিম</string>
+
+    <!-- Permissions -->
+    <string name="perm_card_title">প্রয়োজনীয় অনুমতিসমূহ</string>
+    <string name="perm_sms_title">SMS পাঠানোর অনুমতি</string>
+    <string name="perm_sms_rationale">আপনার এয়ারটেল সিমের মাধ্যমে বাংলা ও ইংরেজি এসএমএস পাঠাতে Android SmsManager-এর জন্য এটি প্রয়োজন। আমরা কখনোই ব্যক্তিগত ইনবক্স পড়ি না।</string>
+    <string name="perm_phone_title">ফোন স্টেট অনুমতি</string>
+    <string name="perm_phone_rationale">Android 10+-এ সিম স্লট শনাক্ত করতে, অপারেটর যাচাই করতে এবং মাল্টি-সিম নির্বাচন করতে এটি প্রয়োজন।</string>
+    <string name="perm_notif_title">নোটিফিকেশন অনুমতি</string>
+    <string name="perm_notif_rationale">ব্যাকগ্রাউন্ডে গেটওয়ে চালু থাকার সময় স্থায়ী স্ট্যাটাস দেখানোর জন্য প্রয়োজন।</string>
+    <string name="perm_status_granted">অনুমোদিত</string>
+    <string name="perm_status_missing">প্রয়োজন</string>
+
+    <!-- Quick Send -->
+    <string name="quick_send_title">এসএমএস পাঠান</string>
+    <string name="quick_send_subtitle">নির্বাচিত সিম দিয়ে এক বা একাধিক নম্বরে</string>
+    <string name="quick_send_recipients_label">প্রাপক নম্বর (কমা বা নতুন লাইন)</string>
+    <string name="quick_send_recipients_hint">+88016XXXXXXXX, 016XXXXXXXX</string>
+    <string name="quick_send_message_label">বার্তা (ইংরেজি GSM অথবা বাংলা ইউনিকোড)</string>
+    <string name="quick_send_message_hint">আপনার এসএমএস বার্তা এখানে লিখুন…</string>
+    <string name="quick_send_encoding_gsm">GSM-7</string>
+    <string name="quick_send_encoding_unicode">ইউনিকোড (বাংলা)</string>
+    <string name="quick_send_segments">%1$d অক্ষর · %2$d পার্ট</string>
+    <string name="quick_send_button">কিউতে যোগ ও পাঠান</string>
+    <string name="quick_send_invalid_number">কমপক্ষে একটি বৈধ মোবাইল নম্বর দিন</string>
+    <string name="quick_send_empty_body">বার্তা খালি রাখা যাবে না</string>
+    <string name="quick_send_limit_reached">দৈনিক এসএমএস সীমা পূর্ণ হয়েছে (%1$d)</string>
+    <string name="quick_send_queued_count">%1$dটি এসএমএস কিউতে যোগ হয়েছে</string>
+
+    <!-- Queue Screen -->
+    <string name="queue_title">এসএমএস ডিসপ্যাচ কিউ</string>
+    <string name="queue_sync_now">সার্ভার সিঙ্ক</string>
+    <string name="queue_clear_completed">সম্পন্নগুলো মুছুন</string>
+    <string name="queue_filter_all">সব</string>
+    <string name="queue_filter_pending">অপেক্ষমাণ</string>
+    <string name="queue_filter_sent">পাঠানো</string>
+    <string name="queue_filter_delivered">ডেলিভারড</string>
+    <string name="queue_filter_failed">ব্যর্থ</string>
+    <string name="queue_empty_title">কিউ খালি আছে</string>
+    <string name="queue_empty_subtitle">আপনার PHP ব্যাকএন্ড বা ম্যানুয়াল ডিসপ্যাচ থেকে আসা এসএমএস এখানে রিয়েল-টাইম স্ট্যাটাসসহ দেখা যাবে।</string>
+    <string name="queue_retry_manual">পুনরায় চেষ্টা</string>
+    <string name="queue_cancel_item">বাতিল</string>
+    <string name="queue_uncertain_note">অপারেটর ডেলিভারি নিশ্চিত হয়নি — ডুপ্লিকেট এড়াতে অটো-রিসেন্ড বন্ধ আছে।</string>
+
+    <!-- Logs Screen -->
+    <string name="logs_title">অডিট ও অ্যাক্টিভিটি লগ</string>
+    <string name="logs_clear">লগ মুছুন</string>
+    <string name="logs_filter_all">সব</string>
+    <string name="logs_filter_info">তথ্য</string>
+    <string name="logs_filter_warning">সতর্কতা</string>
+    <string name="logs_filter_error">ত্রুটি</string>
+    <string name="logs_filter_security">নিরাপত্তা</string>
+    <string name="logs_empty_title">কোনো অডিট লগ নেই</string>
+    <string name="logs_empty_subtitle">ডিভাইস অথেনটিকেশন, HTTPS সিঙ্ক, এসএমএস কলব্যাক এবং নিরাপত্তা তথ্য এখানে সংরক্ষিত থাকবে।</string>
+
+    <!-- Settings Screen -->
+    <string name="settings_title">API ও গেটওয়ে সেটিংস</string>
+    <string name="settings_backend_card">PHP/MySQL HTTPS ব্যাকএন্ড</string>
+    <string name="settings_base_url_label">HTTPS বেস URL</string>
+    <string name="settings_base_url_hint">https://sms.yourdomain.com/api/</string>
+    <string name="settings_https_error">নিরাপত্তার জন্য শুধুমাত্র HTTPS URL অনুমোদিত</string>
+    <string name="settings_device_id_label">ডিভাইস ID</string>
+    <string name="settings_token_label">ডিভাইস API টোকেন (Keystore এনক্রিপ্টেড)</string>
+    <string name="settings_token_saved_hint">টোকেন নিরাপদে সংরক্ষিত (বদলাতে নতুন টোকেন দিন)</string>
+    <string name="settings_token_enter_hint">গোপন API বিয়ারার টোকেন লিখুন</string>
+    <string name="settings_token_clear">টোকেন মুছুন</string>
+    <string name="settings_test_connection">HTTPS সংযোগ পরীক্ষা</string>
+    <string name="settings_save_config">কনফিগারেশন সংরক্ষণ</string>
+    <string name="settings_limits_card">এসএমএস সীমা ও সময়সীমা</string>
+    <string name="settings_daily_limit_label">দৈনিক এসএমএস সীমা</string>
+    <string name="settings_send_delay_label">প্রতি এসএমএস বিরতি (সেকেন্ড)</string>
+    <string name="settings_poll_interval_label">সার্ভার পোলিং বিরতি (সেকেন্ড)</string>
+    <string name="settings_sim_card">পছন্দের সিম রুট</string>
+    <string name="settings_php_guide_button">PHP/MySQL API ডকুমেন্টেশন দেখুন</string>
+    <string name="settings_php_guide_title">PHP/MySQL HTTPS API ডকুমেন্টেশন</string>
+
+    <!-- Foreground Service Notification -->
+    <string name="notif_channel_name">এসএমএস গেটওয়ে সার্ভিস</string>
+    <string name="notif_channel_desc">নিরাপদ HTTPS পোলিং এবং এসএমএস ডিসপ্যাচ পরিচালনা করে</string>
+    <string name="notif_title_active">Dot SMS Gateway চালু আছে</string>
+    <string name="notif_body_active">আজ পাঠানো: %1$d/%2$d · %3$s</string>
+    <string name="notif_action_stop">বন্ধ করুন</string>
+</resources>

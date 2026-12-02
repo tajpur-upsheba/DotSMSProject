@@ -1,0 +1,6 @@
+{
+  "name": "Dot SMS Gateway",
+  "description": "Native Android SMS Gateway for Dot.Solution Bangladesh connecting your Airtel SIM directly to your PHP/MySQL HTTPS backend.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,137 @@
+<resources>
+    <string name="app_name">Dot SMS Gateway</string>
+    <string name="brand_name">Dot.Solution</string>
+    <string name="brand_tagline">Bangladesh · Direct SIM SMS Gateway</string>
+
+    <!-- Navigation -->
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_queue">Queue</string>
+    <string name="nav_logs">Logs</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Language -->
+    <string name="lang_english">EN</string>
+    <string name="lang_bangla">বাংলা</string>
+
+    <!-- Gateway Status -->
+    <string name="gateway_status_online">Gateway Active</string>
+    <string name="gateway_status_offline">Gateway Offline</string>
+    <string name="gateway_status_syncing">Syncing Backend…</string>
+    <string name="gateway_status_error">Attention Required</string>
+    <string name="gateway_activate">Activate Gateway</string>
+    <string name="gateway_deactivate">Stop Gateway</string>
+    <string name="gateway_activation_title">Confirm Gateway Activation</string>
+    <string name="gateway_activation_body">Activating Dot SMS Gateway will connect to your HTTPS PHP backend, fetch authorized SMS jobs, and send SMS directly through your selected SIM card. Carrier charges apply based on your Airtel plan.</string>
+    <string name="gateway_activation_confirm">Enable Now</string>
+    <string name="cancel">Cancel</string>
+    <string name="confirm">Confirm</string>
+    <string name="save">Save</string>
+    <string name="close">Close</string>
+
+    <!-- Server Status -->
+    <string name="server_connected">HTTPS Connected</string>
+    <string name="server_disconnected">Disconnected</string>
+    <string name="server_not_configured">API Not Configured</string>
+    <string name="server_last_heartbeat">Last heartbeat: %1$s</string>
+    <string name="server_never_synced">Not synced yet</string>
+
+    <!-- Stats -->
+    <string name="stats_daily_quota">Daily SMS Quota</string>
+    <string name="stats_daily_used">%1$d / %2$d sent today</string>
+    <string name="stats_sent">Sent</string>
+    <string name="stats_delivered">Delivered</string>
+    <string name="stats_failed">Failed</string>
+    <string name="stats_pending">Queued</string>
+
+    <!-- SIM Detection -->
+    <string name="sim_section_title">SIM &amp; Carrier Hardware</string>
+    <string name="sim_slot_label">SIM %1$d</string>
+    <string name="sim_active_badge">Active Route</string>
+    <string name="sim_no_permission">Phone permission required to inspect SIM slots</string>
+    <string name="sim_grant_permission">Grant Permission</string>
+    <string name="sim_none_detected">No active SIM card detected in device</string>
+    <string name="sim_system_default">System Default SIM</string>
+    <string name="sim_sub_id">Sub ID: %1$d</string>
+    <string name="sim_refresh">Refresh SIMs</string>
+
+    <!-- Permissions -->
+    <string name="perm_card_title">Permissions Needed</string>
+    <string name="perm_sms_title">Send SMS Permission</string>
+    <string name="perm_sms_rationale">Required so Android SmsManager can dispatch queued English and Bangla messages directly through your Airtel SIM card. We never read your personal inbox.</string>
+    <string name="perm_phone_title">Phone State Permission</string>
+    <string name="perm_phone_rationale">Required on Android 10+ to detect installed SIM slots, verify carrier availability, and let you choose the right SIM for multi-SIM phones.</string>
+    <string name="perm_notif_title">Notifications Permission</string>
+    <string name="perm_notif_rationale">Keeps a persistent status indicator while the SMS Gateway service runs reliably in the background.</string>
+    <string name="perm_status_granted">Granted</string>
+    <string name="perm_status_missing">Required</string>
+
+    <!-- Quick Send -->
+    <string name="quick_send_title">Send SMS</string>
+    <string name="quick_send_subtitle">Single or multiple recipients via selected SIM</string>
+    <string name="quick_send_recipients_label">Recipients (comma or newline separated)</string>
+    <string name="quick_send_recipients_hint">+88016XXXXXXXX, 016XXXXXXXX</string>
+    <string name="quick_send_message_label">Message (English GSM or বাংলা Unicode)</string>
+    <string name="quick_send_message_hint">Enter your SMS text here…</string>
+    <string name="quick_send_encoding_gsm">GSM-7</string>
+    <string name="quick_send_encoding_unicode">Unicode (UCS-2)</string>
+    <string name="quick_send_segments">%1$d chars · %2$d part(s)</string>
+    <string name="quick_send_button">Queue &amp; Send SMS</string>
+    <string name="quick_send_invalid_number">Enter at least one valid phone number</string>
+    <string name="quick_send_empty_body">Message body cannot be empty</string>
+    <string name="quick_send_limit_reached">Daily SMS limit reached (%1$d)</string>
+    <string name="quick_send_queued_count">%1$d message(s) queued for dispatch</string>
+
+    <!-- Queue Screen -->
+    <string name="queue_title">SMS Dispatch Queue</string>
+    <string name="queue_sync_now">Sync Backend</string>
+    <string name="queue_clear_completed">Clear Finished</string>
+    <string name="queue_filter_all">All</string>
+    <string name="queue_filter_pending">Pending</string>
+    <string name="queue_filter_sent">Sent</string>
+    <string name="queue_filter_delivered">Delivered</string>
+    <string name="queue_filter_failed">Failed</string>
+    <string name="queue_empty_title">Queue is clear</string>
+    <string name="queue_empty_subtitle">Queued messages from your PHP backend or manual dispatch will appear here with real-time carrier callbacks.</string>
+    <string name="queue_retry_manual">Retry Failed</string>
+    <string name="queue_cancel_item">Cancel</string>
+    <string name="queue_uncertain_note">Delivery unconfirmed by carrier — auto-resend disabled to avoid duplicates.</string>
+
+    <!-- Logs Screen -->
+    <string name="logs_title">Audit &amp; Activity Logs</string>
+    <string name="logs_clear">Clear Logs</string>
+    <string name="logs_filter_all">All</string>
+    <string name="logs_filter_info">Info</string>
+    <string name="logs_filter_warning">Warning</string>
+    <string name="logs_filter_error">Error</string>
+    <string name="logs_filter_security">Security</string>
+    <string name="logs_empty_title">No audit entries yet</string>
+    <string name="logs_empty_subtitle">Authentication events, HTTPS syncs, SMS callbacks, and security checks are recorded here with credentials redacted.</string>
+
+    <!-- Settings Screen -->
+    <string name="settings_title">API &amp; Gateway Settings</string>
+    <string name="settings_backend_card">PHP/MySQL HTTPS Backend</string>
+    <string name="settings_base_url_label">HTTPS Base URL</string>
+    <string name="settings_base_url_hint">https://sms.yourdomain.com/api/</string>
+    <string name="settings_https_error">Only HTTPS URLs are permitted for security</string>
+    <string name="settings_device_id_label">Device ID</string>
+    <string name="settings_token_label">Device API Token (Keystore Encrypted)</string>
+    <string name="settings_token_saved_hint">Token securely stored (enter new token to replace)</string>
+    <string name="settings_token_enter_hint">Paste secret API bearer token</string>
+    <string name="settings_token_clear">Clear Token</string>
+    <string name="settings_test_connection">Test HTTPS Auth</string>
+    <string name="settings_save_config">Save Configuration</string>
+    <string name="settings_limits_card">Sending Limits &amp; Timing</string>
+    <string name="settings_daily_limit_label">Daily SMS Limit</string>
+    <string name="settings_send_delay_label">Delay Between SMS (seconds)</string>
+    <string name="settings_poll_interval_label">Backend Poll Interval (seconds)</string>
+    <string name="settings_sim_card">Preferred SIM Route</string>
+    <string name="settings_php_guide_button">View PHP/MySQL API Contract</string>
+    <string name="settings_php_guide_title">PHP/MySQL HTTPS API Contract</string>
+
+    <!-- Foreground Service Notification -->
+    <string name="notif_channel_name">SMS Gateway Service</string>
+    <string name="notif_channel_desc">Maintains secure HTTPS polling and SMS dispatch status</string>
+    <string name="notif_title_active">Dot SMS Gateway Active</string>
+    <string name="notif_body_active">Sent today: %1$d/%2$d · %3$s</string>
+    <string name="notif_action_stop">Stop</string>
+</resources>
